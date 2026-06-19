@@ -1,5 +1,5 @@
-## 🌟 Welcome to my digital space!I'm an Information Systems graduate who uses my love for stories, manga, and digital art to fuel my tech projects. I don't just organize data and design interfaces—I build them with a creative spark.
-
+## 🌟 Welcome to my digital space!
+## I'm an Information Systems graduate who uses my love for stories, manga, and digital art to fuel my tech projects. I don't just organize data and design interfaces—I build them with a creative spark. 
 ## 👇 Explore my repositories below to see my design, art, and data projects!
 
 <!--
