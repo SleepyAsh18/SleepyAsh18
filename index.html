@@ -1,1 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creative Workspace</title>
+    <style>
+        /* CSS Reset & Variable Setup */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-color: #1a1a1e;       /* Cozy late-night dark slate */
+            --card-bg: #232329;        /* Slightly lighter slate for contrast */
+            --text-main: #e6e6e9;      /* Soft cream/off-white text */
+            --text-muted: #95959f;     /* Lazy, dim text for notes */
+            --accent: #bda6ff;         /* Pastel lavender for links/accents */
+            --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-stack);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Header Section */
+        header {
+            margin-bottom: 3rem;
+            border-bottom: 1px dashed var(--text-muted);
+            padding-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Status Widget */
+        .status-widget {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(189, 166, 255, 0.08);
+            border: 1px solid rgba(189, 166, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--accent);
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #5af78e;
+            border-radius: 50%;
+            margin-right: 8px;
+            display: inline-block;
+        }
+
+        /* Portfolio Grid Layout */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 500px) {
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Individual Content Cards */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.8rem;
+            border: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(189, 166, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .card-emoji {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .card-tagline {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #d1d1d6;
+            margin-bottom: 1.2rem;
+        }
+
+        /* Universal Link List */
+        .link-list {
+            list-style: none;
+        }
+
+        .link-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            transition: opacity 0.2s;
+        }
+
+        a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 4rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Header Zone -->
+        <header>
+            <h1>[Your Name or Alias]</h1>
+            <p class="subtitle">Solving sales challenges by day, illustrating worlds by night. Welcome to the sandbox.</p>
+            
+            <!-- Quick Status Box (Lazy/Lowkey Vibe) -->
+            <div class="status-widget">
+                <span class="status-dot"></span>
+                Current State: Closing deals, sketching Chapter 3, drinking cold coffee.
+            </div>
+        </header>
+
+        <!-- Main Categories Layout -->
+        <main class="portfolio-grid">
+
+            <!-- Section 1: Manga/Illustration -->
+            <section class="card">
+                <div class="card-emoji">🎨</div>
+                <h2>Manga & Illustration</h2>
+                <div class="card-tagline">"The Visuals"</div>
+                <p>Casual scribbles, character designs, and long-term comic layouts. My heart is in the ink brush.</p>
+                <ul class="link-list">
+                    <li><a href="[Your Instagram URL]" target="_blank">→ Instagram (Art Stream)</a></li>
+                    <li><a href="[Your TikTok URL]" target="_blank">→ TikTok (Speedpaints)</a></li>
+                    <li><a href="[Your Patreon URL]" target="_blank">→ Patreon (Behind the Scenes)</a></li>
+                </ul>
+            </section>
+
+            <!-- Section 2: High-Ticket Closing -->
+            <section class="card">
+                <div class="card-emoji">💰</div>
+                <h2>High-Ticket Closing</h2>
+                <div class="card-tagline">"The Business"</div>
+                <p>Consultative, low-pressure remote sales. Connecting high-value solutions to real human problems.</p>
+                <ul class="link-list">
+                    <li><a href="[Your LinkedIn URL]" target="_blank">→ LinkedIn (Professional Hub)</a></li>
+                    <li><a href="[Your Upwork URL]" target="_blank">→ Upwork Profile</a></li>
+                    <li><a href="mailto:[Your Email Address]">→ Book a Sales Consultation</a></li>
+                </ul>
+            </section>
+
+            <!-- Section 3: Novel Writing -->
+            <section class="card">
+                <div class="card-emoji">✍️</div>
+                <h2>Novel Writing</h2>
+                <div class="card-tagline">"The Stories"</div>
+                <p>Building extensive lore and narratives. Currently working on an urban fantasy manuscript.</p>
+                <ul class="link-list">
+                    <li><a href="#" target="_blank">→ Current Work-In-Progress [Link]</a></li>
+                    <li><a href="[Your Patreon URL]" target="_blank">→ Early Chapter Access</a></li>
+                </ul>
+            </section>
+
+            <!-- Section 4: Future Hyperfixations -->
+            <section class="card">
+                <div class="card-emoji">🌀</div>
+                <h2>Other Obsessions</h2>
+                <div class="card-tagline">"The Sandbox"</div>
+                <p>Space reserved for coding projects, tech stacks, video game deep dives, or whatever else I catch interest in next.</p>
+                <ul class="link-list">
+                    <li><a href="https://github.com[YourGitHubUsername]" target="_blank">→ View My Repositories</a></li>
+                </ul>
+            </section>
+
+        </main>
+
+        <!-- Minimal Footer -->
+        <footer>
+            <p>Designed with minimal effort. Kept intentionally lowkey.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.75rem;">© 2026 [Your Name]</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
 
